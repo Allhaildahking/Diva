@@ -1,4 +1,3 @@
 # One hostname per line. Exact match only.
 # Add only domains you own.
-destiny.com
-www.destiny.com
+allhaildahking.netlify.app
